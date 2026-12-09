@@ -176,6 +176,39 @@
       .btn-heal:active { box-shadow: 0 2px 0 #043d1e; }
       .foot { margin: 8px 0 0; font-size: .95rem; font-weight: 800; color: #b9f2c6; }
 
+      /* ---------- iklan sponsor (pola LokerKu) ---------- */
+      .ad-box {
+        margin-top: 22px;
+        width: min(100%, 340px);
+        padding: 12px 12px 16px;
+        background: rgba(2, 44, 21, .42);
+        border: 2.5px dashed rgba(255, 255, 255, .65);
+        border-radius: 20px;
+      }
+      .ad-label {
+        margin: 0 0 10px;
+        font-size: .78rem; font-weight: 900; letter-spacing: .08em;
+        text-transform: uppercase; color: #d8ffe0;
+      }
+      .ad-banner {
+        width: 300px; max-width: 100%; min-height: 250px;
+        margin: 0 auto; display: flex; align-items: center; justify-content: center;
+        overflow: hidden; border-radius: 12px; background: rgba(255, 255, 255, .08);
+      }
+      .ad-banner iframe { max-width: 100%; border: 0; }
+      .sponsor-links {
+        display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;
+        margin-top: 14px;
+      }
+      .sponsor-links a {
+        font-family: "Fredoka", sans-serif; font-weight: 600; font-size: .98rem;
+        min-height: 48px; padding: 11px 18px; border-radius: 999px;
+        border: 3px solid #043d1e; background: #fff; color: #045c2c;
+        text-decoration: none; box-shadow: 0 5px 0 #043d1e;
+        display: inline-flex; align-items: center;
+      }
+      .sponsor-links a:active { transform: translateY(3px); box-shadow: 0 2px 0 #043d1e; }
+
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
         .floater { display: none; }
@@ -278,6 +311,26 @@
       </div>
 
       <p class="foot">tetap senyum, walau retak.</p>
+
+      <section class="ad-box" aria-label="Iklan sponsor">
+        <p class="ad-label">Iklan &bull; Sponsor</p>
+        <div class="ad-banner">
+          <script>
+            atOptions = {
+              'key': 'dec92f7efc46c340c7cae80e13ad1e9a',
+              'format': 'iframe',
+              'height': 250,
+              'width': 300,
+              'params': {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://carwheelcn.com/22/dec92f7efc46c340c7cae80e13ad1e9a"></script>
+        </div>
+        <div class="sponsor-links">
+          <a href="https://asiafilm.org/4/7ff606158ca105b26cf0b7dfb277ec90" target="_blank" rel="sponsored noopener noreferrer">Penawaran Sponsor 1</a>
+          <a href="https://apiguinee.org/4/dd7c9aa3f6661c56cf5c75a2836a9617" target="_blank" rel="sponsored noopener noreferrer">Penawaran Sponsor 2</a>
+        </div>
+      </section>
     </main>
 
     <script>
